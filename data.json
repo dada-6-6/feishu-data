@@ -14,7 +14,7 @@
     "quantity": 3,
     "editQuantity": "",
     "productionStatus": "排版中",
-    "allocationStatus": "待分配",
+    "allocationStatus": "分配成功",
     "dueDate": "2026-12-29 00:00",
     "qcReviewCompletedDate": "",
     "videoDueDate": "2027-01-03 23:59",
